@@ -70,6 +70,7 @@ Front-ends that let humans actually use the runtimes above.
 - [Open WebUI](https://github.com/open-webui/open-webui) - The de facto self-hosted chat UI. Multi-user, RAG built in, plugin system, runs on Docker in one command.
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Polished multi-user chat UI. Bring-your-own keys for cloud models, but pairs cleanly with local backends.
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - All-in-one desktop app: chat + workspaces + RAG over your documents. Available as desktop binary or self-hosted server.
+- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop app that coordinates specialist agents across project files and supports local OpenAI-compatible model endpoints.
 - [GPT4All](https://gpt4all.io) - Friendly desktop chat client with a built-in model library. Solid first install for non-technical users.
 - [Msty](https://msty.app) - Slick cross-platform chat app supporting local and cloud models side-by-side. Closed source but free tier is generous.
 - [h2oGPT](https://github.com/h2oai/h2ogpt) - Enterprise-flavored local LLM + RAG platform from H2O.ai.
