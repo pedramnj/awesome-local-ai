@@ -79,6 +79,7 @@ Front-ends that let humans actually use the runtimes above.
 - [Page Assist](https://github.com/n4ze3m/page-assist) - Browser extension that lets local LLMs see your current page. Surprisingly useful.
 - [Enchanted](https://github.com/AugustDev/enchanted) - Native macOS / iOS app for talking to Ollama instances.
 - [Sanctum](https://sanctum.ai) - macOS-native chat app, privacy-first framing.
+- [openotes](https://github.com/tepjey/openotes) - Local FastAPI web app that turns lectures, short-form videos, audio, and slides into structured study notes with timestamps, OCR fallback, and Ask AI chat.
 
 ---
 
