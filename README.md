@@ -91,6 +91,7 @@ Editor integrations that keep your codebase on your machine.
 - [twinny](https://github.com/twinnydotdev/twinny) - VS Code extension specifically built for Ollama-backed autocomplete and chat.
 - [Aider](https://github.com/Aider-AI/aider) - Terminal-based pair programmer. Works fully offline with any local standard chat-completion API compatible endpoint.
 - [Cline](https://github.com/cline/cline) - Agentic coding extension for VS Code; supports local model endpoints.
+- [Hushavyr](https://github.com/mathias82/Hushavyr) — VS Code extension that reviews local Git diffs with Ollama and checks for hardcoded secrets without a model.
 - [llama-coder](https://github.com/ex3ndr/llama-coder) - VS Code extension; Ollama-only, focused on completions.
 - [Privy](https://github.com/srikanth235/privy) - Open-source autocomplete + chat focused on privacy.
 - [Refact.ai](https://github.com/smallcloudai/refact) - Open-source self-hosted code assistant (chat + completions + agents).
