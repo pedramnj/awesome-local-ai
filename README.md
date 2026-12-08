@@ -79,6 +79,7 @@ Front-ends that let humans actually use the runtimes above.
 - [Page Assist](https://github.com/n4ze3m/page-assist) - Browser extension that lets local LLMs see your current page. Surprisingly useful.
 - [Enchanted](https://github.com/AugustDev/enchanted) - Native macOS / iOS app for talking to Ollama instances.
 - [Sanctum](https://sanctum.ai) - macOS-native chat app, privacy-first framing.
+- [LUCI](https://luci.memories.ai) - Local-first desktop screen and bot-free meeting memory app for Apple Silicon macOS and Windows 10/11 with native Ollama, Foundry Local, and LM Studio support for on-device Q&A and note generation (free local recording and search; paid Pro tier for daily agent access).
 
 ---
 
