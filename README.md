@@ -318,6 +318,7 @@ Real people fixing real problems in real time.
 - [Simon Willison's Weblog](https://simonwillison.net) - Practical experiments with local models; the best "what actually works today" log.
 - [Hugging Face Daily Papers](https://huggingface.co/papers) - Curated paper firehose with discussion threads.
 - [The Gradient](https://thegradient.pub) - Long-form essays on ML research; broader than local-AI but often touches it.
+- [Local AI Scout](https://localaiscout.com) - Hands-on tests of local models on a 24 GB MacBook Air, with memory needs, speeds and setup guides for Ollama, LM Studio and ComfyUI.
 
 ---
 
