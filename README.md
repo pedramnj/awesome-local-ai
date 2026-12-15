@@ -79,6 +79,7 @@ Front-ends that let humans actually use the runtimes above.
 - [Page Assist](https://github.com/n4ze3m/page-assist) - Browser extension that lets local LLMs see your current page. Surprisingly useful.
 - [Enchanted](https://github.com/AugustDev/enchanted) - Native macOS / iOS app for talking to Ollama instances.
 - [Sanctum](https://sanctum.ai) - macOS-native chat app, privacy-first framing.
+- [UniqueChat](https://github.com/uniqueopensource/uniquechat) — Python chat interface that downloads compatible Hugging Face models for offline inference and accepts local text-file attachments.
 
 ---
 
