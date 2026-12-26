@@ -155,6 +155,7 @@ Multi-step, tool-using systems that you can run end-to-end without cloud APIs.
 - [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) - Word-accurate timestamps without retraining.
 - [Vosk](https://alphacephei.com/vosk/) - Offline speech recognition in many languages. Tiny models, great for embedded.
 - [Moonshine](https://github.com/usefulsensors/moonshine) - Fast STT for resource-constrained devices.
+- [Kurn](https://github.com/carlosmazzei/Kurn) — Free, MIT-licensed iPhone and iPad meeting recorder with offline speech recognition and speaker diarization using Apple Speech, whisper.cpp, FluidAudio, and sherpa-onnx.
 
 ### Text-to-Speech
 
