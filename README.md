@@ -155,6 +155,7 @@ Multi-step, tool-using systems that you can run end-to-end without cloud APIs.
 - [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) - Word-accurate timestamps without retraining.
 - [Vosk](https://alphacephei.com/vosk/) - Offline speech recognition in many languages. Tiny models, great for embedded.
 - [Moonshine](https://github.com/usefulsensors/moonshine) - Fast STT for resource-constrained devices.
+- [Voltip with TinyASR](https://github.com/sma-abyar/voltip) - Desktop dictation app (independent Voltip fork) with TinyASR for offline, CPU-only speech-to-text; Persian/English ready and other-language models by import.
 
 ### Text-to-Speech
 
